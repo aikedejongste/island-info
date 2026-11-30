@@ -31,9 +31,9 @@ Where to find the best coffee on Koh Lanta, and where to buy beans, decaf and eq
 
 ## Decaf
 
-You can buy ground decaf coffee online on <https://th.iherb.com?ref=lantanomads.com>.
+You can buy ground decaf coffee online on [iHerb.com](https://th.iherb.com/?ref=lantanomads.com).
 
-You can order a decaf americano in [KoHub](https://www.kohub.org).
+You can order a decaf americano in [KoHub](https://www.kohub.org/?ref=lantanomads.com).
 
 ## Equipment
 
