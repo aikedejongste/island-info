@@ -20,7 +20,7 @@ The two classic island trips from Koh Lanta are Koh Rok, for snorkelling, and th
 
 Koh Rok is a pair of islands in Mu Ko Lanta National Park, about an hour south of Koh Lanta by speedboat. It's the classic snorkelling trip, and most tours add a second stop at Koh Haa.
 
-A typical speedboat day trip picks you up at your hotel around 8:00, snorkels at Koh Rok in the morning, has lunch on the beach, stops at Koh Haa in the afternoon and gets you back around 16:00. As an example, [one operator](https://triplanta.com/tour/%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%95%E0%B8%B0%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B9%87%E0%B8%87/) charges 1,800 THB per adult, including hotel transfer, lunch and snorkel gear.
+A typical speedboat day trip picks you up at your hotel around 8:00, snorkels at Koh Rok in the morning, has lunch on the beach, stops at Koh Haa in the afternoon and gets you back around 16:00. As an example, [one operator](https://triplanta.com/tour/%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%95%E0%B8%B0%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B9%87%E0%B8%87/?ref=lantanomads.com) charges 1,800 THB per adult, including hotel transfer, lunch and snorkel gear.
 
 ## 4 Islands tour
 
@@ -34,7 +34,7 @@ The 4 Islands tour hops between the islands south of Koh Lanta. The highlight is
 
 *Photo: [Siamways](https://commons.wikimedia.org/wiki/File:Ko-Ngai-Thailand.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)*
 
-By speedboat it's a full day, from about 8:00 to 16:00. [The same operator](https://triplanta.com/tour/%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C-4-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0-%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%95%E0%B8%A3%E0%B8%B1%E0%B8%87-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0/) charges 1,500 THB per adult, with transfer, lunch and snorkel gear.
+By speedboat it's a full day, from about 8:00 to 16:00. [The same operator](https://triplanta.com/tour/%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C-4-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0-%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%95%E0%B8%A3%E0%B8%B1%E0%B8%87-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0/?ref=lantanomads.com) charges 1,500 THB per adult, with transfer, lunch and snorkel gear.
 
 ## National park fee
 

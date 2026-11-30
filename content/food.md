@@ -46,7 +46,7 @@ Where to eat on Koh Lanta, from breakfast spots to seafood dinners, plus how to 
 Grab Food and the other big delivery apps barely cover Koh Lanta, and [Grab doesn't work here at all](/grab/). Use one of the local services instead:
 
 - [Lanta365](https://lanta365pwa.web.app/lang?ref=lantanomads.com) - The island's own food delivery service, running since 2019. Order online.
-- [KOHME](https://kohme.delivery/en/koh-lanta/restaurants/) - A delivery app with about 36 Koh Lanta restaurants (November 2026), from Thai and Indian to pizza and breakfast.
+- [KOHME](https://kohme.delivery/en/koh-lanta/restaurants/?ref=lantanomads.com) - A delivery app with about 36 Koh Lanta restaurants (November 2026), from Thai and Indian to pizza and breakfast.
 
 ## Where to buy
 

@@ -14,7 +14,7 @@ Where to find a doctor, clinic or dentist on Koh Lanta, including 24-hour emerge
 You can walk in to all clinics.
 
 - [Dr. Salarin](https://www.google.com/maps/search/?api=1&query=Dr+Salarin+Clinic+Phra+Ae+Koh+Lanta) - A good GP on Long Beach.
-- [Dr. Pad in Saladan](https://www.google.com/maps/search/?api=1&query=Dr+Pad+Clinic+Saladan+Koh+Lanta) - For something more advanced. Blood tests, ultrasound, X-ray and EKG on site, and they can send a doctor to your hotel. Open every day, with an emergency line and ambulance around the clock. Dr. Pad also offers the [Qdenga dengue vaccine](https://drpadclinic.com/product/dengue-vaccine-qdenga/) (two doses, three months apart).
+- [Dr. Pad in Saladan](https://www.google.com/maps/search/?api=1&query=Dr+Pad+Clinic+Saladan+Koh+Lanta) - For something more advanced. Blood tests, ultrasound, X-ray and EKG on site, and they can send a doctor to your hotel. Open every day, with an emergency line and ambulance around the clock. Dr. Pad also offers the [Qdenga dengue vaccine](https://drpadclinic.com/product/dengue-vaccine-qdenga/?ref=lantanomads.com) (two doses, three months apart).
 - [Thonburi Lanta](https://www.google.com/maps/search/?api=1&query=Thonburi+Lanta+Medical+Clinic+Koh+Lanta) - Outpatient clinic from 8:00 to 20:00, and a 24-hour emergency room with ambulance transfer. About 8 minutes from Saladan pier.
 - [Koh Lanta Hospital](https://www.google.com/maps/search/?api=1&query=Koh+Lanta+Hospital) - The public hospital, open 24 hours.
 
