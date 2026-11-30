@@ -41,3 +41,9 @@ You can also take a look there: <https://maps.app.goo.gl/uswCQvZeskBWi5DR9>
 ## Plants
 
 At the [Flower Shop](https://maps.app.goo.gl/H8hZibZRqRB18z6n7).
+
+## Portable monitor
+
+<img src="/images/buy/portable-monitor.jpg" alt="Tern Setups 16-inch portable monitor on a tripod stand" width="240" height="320" loading="lazy">
+
+If you want a second screen, the [Tern Setups portable monitor + stand](https://ternsetups.com/products/portable-monitor-setup) fits in a backpack. A screen on a stand beats a laptop-attached monitor: you keep using your laptop's own keyboard and touchpad, so there's no need to bring an external keyboard and mouse. And because the screen sits at eye level, it's much better for your posture than looking down at a laptop all day.
