@@ -27,7 +27,7 @@ About 2,100-3,300 THB for the car, more for a bigger van. The driver waits for y
   </div>
   <div class="contact-card">
     <strong>Go2Lanta</strong>
-    <a href="https://go2lanta.com/?ref=lantanomads.com" target="_blank" rel="noopener">go2lanta.com</a>
+    <a href="https://go2lanta.com/koh-lanta-tickets-and-tours/private-vehicle-transfer/?ref=lantanomads.com" target="_blank" rel="noopener">go2lanta.com</a>
   </div>
   <div class="contact-card">
     <strong>Bao Lanta Transfer</strong>
