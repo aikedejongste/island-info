@@ -11,7 +11,7 @@ Where to eat on Koh Lanta, from breakfast spots to seafood dinners, plus how to 
 
 ## Breakfast places
 
-[Escape Cafe](https://www.google.com/maps/search/?api=1&query=Escape+Cafe+Koh+Lanta)
+[Escape Cafe](https://www.google.com/maps/search/?api=1&query=Escape+Cafe+Koh+Lanta) - Currently closed because it's under construction.
 
 [Mem's Coffee Corner](https://www.google.com/maps/search/?api=1&query=Mem%27s+Coffee+Corner+Koh+Lanta)
 
