@@ -1,7 +1,9 @@
-{{- $anchor := .Get "title" | anchorize -}}
 <div class="beach">
   <div class="beach-text">
-    <h2 id="{{ $anchor }}">{{ .Get "title" }} <a class="heading-anchor" href="#{{ $anchor }}" aria-label="Anchor">#</a></h2>
+    {{- with .Get "title" }}
+    {{- $anchor := anchorize . }}
+    <h2 id="{{ $anchor }}">{{ . }} <a class="heading-anchor" href="#{{ $anchor }}" aria-label="Anchor">#</a></h2>
+    {{- end }}
     {{ .Inner | markdownify }}
   </div>
   {{- with .Get "img" }}
