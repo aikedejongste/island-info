@@ -16,14 +16,14 @@ Koh Lanta has two well-known Thai cooking schools. Both run a day and an evening
 
 The original Thai cooking school on Koh Lanta, open since 2002, on Klong Dao Beach in an open-air beachfront setting with a pool. You make curry paste, 2 starters and 2 main courses, then eat what you cooked. Recipes are sent home with you.
 
-All profits go to [Lanta Animal Welfare](https://www.lantaanimalwelfare.com/), which rescues and treats stray animals on the island.
+All profits go to [Lanta Animal Welfare](https://www.lantaanimalwelfare.com/?ref=lantanomads.com), which rescues and treats stray animals on the island.
 
 - **Day class:** starts at 11:00 and includes a tour of Lanta Animal Welfare. Children under 13 can join.
 - **Evening class:** starts at 17:00 and includes a cocktail class. Adults only.
 - Both take about 5 hours.
 - **Prices:** 2,300 THB for one person, or 3,600 THB for two people booking together.
 
-Book directly at [timeforlime.net](https://timeforlime.net/contact/). Check their booking calendar for which days classes run.
+Book directly at [timeforlime.net](https://timeforlime.net/contact/?ref=lantanomads.com). Check their booking calendar for which days classes run.
 
 ### [Cooking with Mon](https://www.google.com/maps/search/?api=1&query=Cooking+with+Mon+Koh+Lanta)
 
@@ -33,7 +33,7 @@ A cooking school in the Long Beach area and one of the best-reviewed on the isla
 - **Evening class:** 16:30 to 21:00
 - **Price:** 1,750 THB per person. Children aged 8 to 12 can cook with a parent for 750 THB extra, and under 8 join for free.
 
-Book online at [cookingwithmon.com](http://www.cookingwithmon.com/).
+Book online at [cookingwithmon.com](http://www.cookingwithmon.com/?ref=lantanomads.com).
 
 ## Go-Karting
 

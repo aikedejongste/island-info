@@ -47,7 +47,7 @@ From May the wind turns to the southwest, and the west-facing beaches catch the 
 
 What that means on the island:
 
-- Most of the island closes. KoHub estimates about 80% of businesses shut for the season, and [KoHub itself](https://kohub.org/seasons) is closed from May to October. [Monkey Business](/coworking/) is the coworking space that stays open year-round.
+- Most of the island closes. KoHub estimates about 80% of businesses shut for the season, and [KoHub itself](https://kohub.org/seasons?ref=lantanomads.com) is closed from May to October. [Monkey Business](/coworking/) is the coworking space that stays open year-round.
 - The sea gets rough. Waves and currents get strong, the beaches collect trash from the ocean, and red flags go up, especially in the south. See [when it's safe to swim](/beaches/#when-is-it-safe-to-swim).
 - Snorkelling and island trips stop, and the national park closes Koh Rok and Koh Haa every year. The exact dates change from year to year, so check with your tour operator.
 - Boats from Phuket and Phi Phi keep running all year, just less often, speedboats from Ao Nang pause for part of the season, and most island-hopping routes stop. See [getting to Koh Lanta](/getting-here/).
@@ -55,8 +55,8 @@ What that means on the island:
 
 Rainy season can also bring jellyfish. In June 2026 the national park [closed Koh Ngai, Koh Haa and the beach at the park headquarters](https://www.nationthailand.com/news/general/40067300) for a while after Portuguese man o' war washed up.
 
-To plan your day around the showers, use the free [RainViewer](https://www.rainviewer.com/) app (iOS and Android). It works well on Koh Lanta. The live radar map shows where it's raining and which way the rain is moving, so you can see a shower coming in off the sea and wait it out before you get on the scooter.
+To plan your day around the showers, use the free [RainViewer](https://www.rainviewer.com/?ref=lantanomads.com) app (iOS and Android). It works well on Koh Lanta. The live radar map shows where it's raining and which way the rain is moving, so you can see a shower coming in off the sea and wait it out before you get on the scooter.
 
 ## Where to go in low season
 
-Low season works if all you need is a quiet base with good internet: Monkey Business is open and accommodation is cheap. For beaches and island trips it's the wrong time, and many nomads leave for the season. Places the [KoHub community](https://kohub.org/seasons) suggests include Chiang Mai, the islands in the Gulf of Thailand (Koh Phangan, Koh Samui, Koh Tao), Bali and Lisbon.
+Low season works if all you need is a quiet base with good internet: Monkey Business is open and accommodation is cheap. For beaches and island trips it's the wrong time, and many nomads leave for the season. Places the [KoHub community](https://kohub.org/seasons?ref=lantanomads.com) suggests include Chiang Mai, the islands in the Gulf of Thailand (Koh Phangan, Koh Samui, Koh Tao), Bali and Lisbon.

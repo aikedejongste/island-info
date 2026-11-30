@@ -57,7 +57,7 @@ Koh Lanta has several Muay Thai gyms for every level, from first-timers to peopl
 
 ### Lanta Muay Thai Complex
 
-[Lanta Muay Thai Complex](https://www.google.com/maps/search/?api=1&query=Lanta+Muay+Thai+Complex+Koh+Lanta) - Near Klong Dao. Beginner, intermediate/advanced and kids' classes, plus private lessons and sparring. Group classes come as packages: 1,800 THB for 5 sessions, 2,200 THB for a week, 7,500 THB for a month (one session a day). Open daily 8am to 7:30pm. See [lantamuaythaicomplex.com](https://www.lantamuaythaicomplex.com/pricing-plans/prices) for all prices.
+[Lanta Muay Thai Complex](https://www.google.com/maps/search/?api=1&query=Lanta+Muay+Thai+Complex+Koh+Lanta) - Near Klong Dao. Beginner, intermediate/advanced and kids' classes, plus private lessons and sparring. Group classes come as packages: 1,800 THB for 5 sessions, 2,200 THB for a week, 7,500 THB for a month (one session a day). Open daily 8am to 7:30pm. See [lantamuaythaicomplex.com](https://www.lantamuaythaicomplex.com/pricing-plans/prices?ref=lantanomads.com) for all prices.
 
 ### Lanta Muay Thai Academy
 
@@ -69,16 +69,16 @@ Koh Lanta has several Muay Thai gyms for every level, from first-timers to peopl
 
 ## Classes
 
-[Fit On Lanta](https://maps.app.goo.gl/KV93eCEPcVzbbv829) - Morning group classes at 8:00 and 9:15: HYROX, strength and conditioning, and HIIT. They also run open gym sessions with an ice bath. You don't need to book. See their [website](https://www.fitonlanta.com/schedule) for the schedule and prices.
+[Fit On Lanta](https://maps.app.goo.gl/KV93eCEPcVzbbv829) - Morning group classes at 8:00 and 9:15: HYROX, strength and conditioning, and HIIT. They also run open gym sessions with an ice bath. You don't need to book. See their [website](https://www.fitonlanta.com/schedule?ref=lantanomads.com) for the schedule and prices.
 
-[Slava Total Workout](https://maps.app.goo.gl/wkPqUMUxK55g1mfz8) - Outdoor circuit class on the rooftop of Lanta Sport Resort, every weekday at 8 in the morning, plus 9:30 on Monday, Wednesday and Friday. An hour of strength and conditioning with kettlebells, dumbbells, TRX, Bulgarian bags and resistance bands, scaled to your level. Book ahead on WhatsApp through their [website](https://www.slavatotalworkout.com).
+[Slava Total Workout](https://maps.app.goo.gl/wkPqUMUxK55g1mfz8) - Outdoor circuit class on the rooftop of Lanta Sport Resort, every weekday at 8 in the morning, plus 9:30 on Monday, Wednesday and Friday. An hour of strength and conditioning with kettlebells, dumbbells, TRX, Bulgarian bags and resistance bands, scaled to your level. Book ahead on WhatsApp through their [website](https://www.slavatotalworkout.com?ref=lantanomads.com).
 
 ## Yoga
 
 ### Oasis Yoga
 
-[Oasis Yoga](https://www.google.com/maps/search/?api=1&query=Oasis+Yoga+Bungalows+Koh+Lanta) - Yoga in a tree house studio at Oasis Yoga Bungalows on Klong Dao. Classes every morning, plus afternoon classes on some days: Vinyasa flow, yin and sunset stretch. Non-guests are welcome. There are no reservations, so just turn up (check-in opens 35 minutes before class). Mats are provided. A class costs 400 THB, 10 classes 3,000 THB, or 4,500 THB for a monthly unlimited pass, and meditation is free. The schedule changes every month, see [oasisyogabungalows.com](https://www.oasisyogabungalows.com/yoga.html).
+[Oasis Yoga](https://www.google.com/maps/search/?api=1&query=Oasis+Yoga+Bungalows+Koh+Lanta) - Yoga in a tree house studio at Oasis Yoga Bungalows on Klong Dao. Classes every morning, plus afternoon classes on some days: Vinyasa flow, yin and sunset stretch. Non-guests are welcome. There are no reservations, so just turn up (check-in opens 35 minutes before class). Mats are provided. A class costs 400 THB, 10 classes 3,000 THB, or 4,500 THB for a monthly unlimited pass, and meditation is free. The schedule changes every month, see [oasisyogabungalows.com](https://www.oasisyogabungalows.com/yoga.html?ref=lantanomads.com).
 
 ### Lanta Yoga
 
-[Lanta Yoga](https://www.google.com/maps/search/?api=1&query=Lanta+Yoga+Koh+Lanta) - Small studio in the Long Beach area. Vinyasa flow on Monday, Wednesday and Friday from 9 to 10:30am. 300 THB per class or 2,500 THB for 10 classes. See [lanta-yoga.com](https://www.lanta-yoga.com/schedule-prices) for the current schedule.
+[Lanta Yoga](https://www.google.com/maps/search/?api=1&query=Lanta+Yoga+Koh+Lanta) - Small studio in the Long Beach area. Vinyasa flow on Monday, Wednesday and Friday from 9 to 10:30am. 300 THB per class or 2,500 THB for 10 classes. See [lanta-yoga.com](https://www.lanta-yoga.com/schedule-prices?ref=lantanomads.com) for the current schedule.
