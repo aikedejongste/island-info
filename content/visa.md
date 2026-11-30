@@ -12,7 +12,11 @@ Most visitors get **30 days visa-free** in Thailand, and you can extend that onc
 
 Want to stay longer from the start? Apply for a tourist visa through the [official Thai e-Visa site](https://www.thaievisa.go.th) before your trip. It gives you up to 60 days per entry according to Thai embassies (e.g. [Washington](https://washingtondc.thaiembassy.org/en/page/trsingle-entry)), and you can extend that by 30 days in Thailand.
 
-Before you fly, fill out the [Thailand Digital Arrival Card (TDAC)](https://tdac.immigration.go.th). It's required for every arrival, within 3 days before you land.
+Before you fly, fill out the [Thailand Digital Arrival Card (TDAC)](https://tdac.immigration.go.th). It replaced the old paper arrival form, and every foreign visitor needs one, whether you come in visa-free or on a visa, by air or over land. You can submit it up to 3 days before you arrive.
+
+The TDAC is free. Any site that asks you to pay isn't the official one, and Thai Immigration said in March 2026 that at least 1 in 10 foreign arrivals had registered through a fake site. Only use tdac.immigration.go.th.
+
+You'll sometimes see the card called "DTAC", but dtac is a Thai [mobile network](/internet-and-sim-cards/), now part of True. It has nothing to do with the arrival card.
 
 ## Is there an immigration office on Koh Lanta?
 
