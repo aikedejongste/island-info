@@ -6,7 +6,7 @@ icon: "📋"
 group: "getting-started"
 ---
 
-Most visitors get **30 days visa-free** in Thailand, and you can extend that once by another 30 days. There's no immigration office on Koh Lanta itself, so extensions mean a trip to Krabi Town. Visa agents on the island can help with the paperwork.
+Most visitors get **30 days visa-free** in Thailand, and you can extend that once by another 30 days at the [immigration office in Krabi Town](https://maps.app.goo.gl/Bv3hwC9DPGkRR4zJ7).
 
 > ⚠️ **Changed on 15 September 2026:** Thailand cut visa-free stays from 60 to 30 days and shortened the list of eligible countries to 60 countries and territories ([official notice in the Royal Gazette](https://ratchakitcha.soc.go.th/documents/128703.pdf), in Thai; [English list](https://www.nationthailand.com/news/tourism/40070511)). A lot of websites still say 60 days. Check that your country is on the list before you book.
 
@@ -16,7 +16,7 @@ Before you fly, fill out the [Thailand Digital Arrival Card (TDAC)](https://tdac
 
 ## Is there an immigration office on Koh Lanta?
 
-No. Koh Lanta is part of Krabi province, so extensions and other immigration paperwork go through the [Krabi Immigration Office](https://www.google.com/maps/search/?api=1&query=Krabi+Immigration+Office) in Krabi Town on the mainland. [Thai Immigration](https://www.immigration.go.th/?p=14695) requires you to apply for an extension in person, but one of the [visa agents on the island](#visa-agents-on-koh-lanta) can prepare the paperwork and arrange the trip.
+No. Koh Lanta is part of Krabi province, so extensions and other immigration paperwork go through the [Krabi Immigration Office](https://maps.app.goo.gl/Bv3hwC9DPGkRR4zJ7) in Krabi Town on the mainland. [Thai Immigration](https://www.immigration.go.th/?p=14695) requires you to apply for an extension in person, but one of the [visa agents on the island](#visa-agents-on-koh-lanta) can prepare the paperwork and arrange the trip.
 
 ## Extending your stay
 
@@ -42,7 +42,7 @@ The closest border crossing is Wang Prachan in Satun, on the Malaysian border. B
 
 If you want to stay and work remotely for months, look into the **Destination Thailand Visa (DTV)**. It's a 5-year multiple-entry visa with stays of up to 180 days, which you can extend once by another 180 days. The fee is 10,000 THB and you need 500,000 THB in savings.
 
-Since 31 August 2026 you have to apply at the Thai embassy for the country you're a citizen or legal resident of, and you need a criminal record certificate.
+Since 31 August 2026 you can only apply at the Thai embassy or consulate that covers your country of citizenship or legal residence. Applications from that date also need a criminal record certificate.
 
 <!---
 
