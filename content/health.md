@@ -22,8 +22,12 @@ You can walk in to all clinics.
 
 There are two dental clinics on the island:
 
-- [Lanta Denté](https://www.google.com/maps/search/?api=1&query=Lanta+Dente+Koh+Lanta) - On Khlong Dao road. Check-ups and cleaning, root canals, implants, whitening and 3D X-ray. Open Monday to Friday, 9:00 to 18:00. See [lantadente.com](https://lantadente.com/).
+- [Lanta Denté](https://www.google.com/maps/search/?api=1&query=Lanta+Dente+Koh+Lanta) - On Khlong Dao road. Check-ups and cleaning, root canals, implants, whitening and 3D X-ray. Open Monday to Friday, 9:00 to 18:00. See [lantadente.com](https://lantadente.com/?ref=lantanomads.com).
 - [Lanta Smile Dental Clinic](https://www.google.com/maps/search/?api=1&query=Lanta+Smile+Dental+Clinic+Koh+Lanta) - The island's other dental clinic.
+
+## Mental health
+
+[Nomad Mental Health](https://nomadmentalhealth.org/?ref=lantanomads.com) - Mental health support for digital nomads, run by a CBT therapist who travels as a nomad too. Free guides on things like loneliness, anxiety and burnout, free group talks, and private online sessions (the first 15-minute call is free). It also lists emergency numbers by country.
 
 ## Nails
 
