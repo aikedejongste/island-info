@@ -59,4 +59,8 @@ To plan your day around the showers, use the free [RainViewer](https://www.rainv
 
 ## Where to go in low season
 
-Low season works if all you need is a quiet base with good internet: Monkey Business is open and accommodation is cheap. For beaches and island trips it's the wrong time, and many nomads leave for the season. Places the [KoHub community](https://kohub.org/seasons?ref=lantanomads.com) suggests include Chiang Mai, the islands in the Gulf of Thailand (Koh Phangan, Koh Samui, Koh Tao), Bali and Lisbon.
+Low season works if all you need is a quiet base with good internet: Monkey Business is open and accommodation is cheap. For beaches and island trips it's the wrong time, and many nomads leave for the season. KoHub closes from May to October too, and its [Koh Lanta seasons page](https://kohub.org/seasons?ref=lantanomads.com) explains what changes on the island in the monsoon and lists where its members go instead.
+
+<img src="/images/montino-logo.svg" alt="Montino logo" width="80" height="80">
+
+We're biased, but many people who spend the winter on Lanta go to [Montino](https://montino.life/?ref=lantanomads.com) for the summer: a coliving community for remote workers above Lake Maggiore in the Italian pre-Alps.
