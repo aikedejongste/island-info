@@ -69,4 +69,6 @@ On the main road near Long Beach. 434 Mbps WiFi, which is faster than most cowor
 
 ### Escape Cafe
 
+**Currently closed because it's under construction.**
+
 Beachfront at the entrance of Long Beach Chalet. 162 Mbps WiFi with power outlets even at the outdoor seats facing the water. Good specialty coffee. No traffic noise. Better for light work days when you want a view more than a monitor.
