@@ -15,3 +15,12 @@ disableKinds = ["taxonomy"]
 
 [params]
   description = "Information for remote workers coming to Koh Lanta, Thailand"
+
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms"]

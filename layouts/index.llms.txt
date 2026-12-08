@@ -1,0 +1,30 @@
+# {{ .Site.Title }}
+
+> {{ .Description }}
+
+{{ .RawContent | strings.TrimSpace }}
+{{- $groups := slice
+  (dict "key" "getting-started" "title" "Getting Started")
+  (dict "key" "work" "title" "Work & Productivity")
+  (dict "key" "food-and-going-out" "title" "Food & Going Out")
+  (dict "key" "explore" "title" "Explore the Island")
+  (dict "key" "practical" "title" "Practical Info")
+}}
+{{- range $groups }}
+{{- $pages := where $.Site.RegularPages.ByWeight ".Params.group" .key }}
+{{- if $pages }}
+
+## {{ .title }}
+{{ range $pages }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
+{{- end }}
+{{- end }}
+{{- $routes := where (where .Site.RegularPages ".Params.group" "==" nil) ".File.BaseFileName" "ne" "about" }}
+{{- with $routes }}
+
+## Routes to Koh Lanta
+{{ range .ByTitle }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
+{{- end }}
