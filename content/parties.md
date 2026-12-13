@@ -52,7 +52,7 @@ Pub Quiz at the [Irish Embassy](https://www.google.com/maps/search/?api=1&query=
 
 ## One-off and pop-up parties
 
-Not every party sticks to the weekly schedule. [This Facebook group](https://www.facebook.com/groups/749988009613417/) is where one-off and pop-up parties get announced. It has some spam mixed in, so scroll past that. 
+Not every party sticks to the weekly schedule. [This Facebook group](https://www.facebook.com/groups/749988009613417/) is where one-off and pop-up parties get announced. It has some spam mixed in, so scroll past that.
 
 ## New Year's Eve
 
