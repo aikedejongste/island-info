@@ -18,6 +18,8 @@ Pub Quiz at the [Irish Embassy](https://www.google.com/maps/search/?api=1&query=
 
 [Pangea](https://www.google.com/maps/search/?api=1&query=Pangea+Beach+Bar+Koh+Lanta), starts at 21:00. A stylish beach bar (for Koh Lanta) on Long Beach with cushions right by the sea, well-made cocktails and fresh coconuts. Sunsets, techno and deep house. To get there go to Lym's and walk south on the beach or go directly from the main road over a dirt road. Happy hour runs 17:00–21:00.
 
+[Cigare Bar](https://maps.app.goo.gl/gYyR1gggiQkmTiBg9) - Reportedly also has a party on Tuesdays. We haven't verified this yet, so check before you go.
+
 ## Wednesday
 
 [Free Descent](https://www.google.com/maps/search/?api=1&query=Free+Descent+Bar+Koh+Lanta) - Karaoke night at this bar near the beach in Saladan, with free pool tables and a dance floor. You get a free shot every time you sing.
@@ -30,6 +32,12 @@ Pub Quiz at the [Irish Embassy](https://www.google.com/maps/search/?api=1&query=
 
 [Fusion Bar](https://www.google.com/maps/search/?api=1&query=Fusion+Bar+Koh+Lanta), starts at 21:00. One of the larger beach parties on the island, above Klong Khong beach. Expect DJs, fire shows, cocktails and a crowd of solo travellers, so it's an easy place to make friends. Signs around the island point the way.
 
+[Free Descent](https://www.google.com/maps/search/?api=1&query=Free+Descent+Bar+Koh+Lanta) - Karaoke night again, with a free shot every time you sing.
+
+[Rasta Baby](https://maps.app.goo.gl/EFJnJGyJdw14X9st5) - Reggae beach bar on Klong Nin beach that reportedly has a party on Fridays, starting at sunset. Not yet verified by us.
+
+[Hippy Trail](https://maps.app.goo.gl/YkhZd9T1gMTqX3eZA) - Amazing Drum & Bass DJ's! They also announce them on [Facebook](https://www.facebook.com/groups/749988009613417/user/100048964430808/).
+
 ## Saturday
 
 [Free Descent](https://www.google.com/maps/search/?api=1&query=Free+Descent+Bar+Koh+Lanta) is a lively bar near the beach in Saladan with a cave-like feel, free pool tables and an energetic dance floor. Saturday is karaoke night too, with the same free shot every time you sing.
@@ -41,6 +49,10 @@ Pub Quiz at the [Irish Embassy](https://www.google.com/maps/search/?api=1&query=
 [Horizon Bar](https://www.google.com/maps/search/?api=1&query=Horizon+Bungalow+Beach+Bar+Klong+Nin+Koh+Lanta) - A chilled beach bar roughly halfway along Klong Nin beach, part of Horizon Bungalows. Deck chairs and big beanbags on the sand make it a good sunset spot. Open from around 19:00 until late.
 
 [Pangea](https://www.google.com/maps/search/?api=1&query=Pangea+Beach+Bar+Koh+Lanta) - Also on Sundays. See Tuesday for how to get there.
+
+## One-off and pop-up parties
+
+Not every party sticks to the weekly schedule. [This Facebook group](https://www.facebook.com/groups/749988009613417/) is where one-off and pop-up parties get announced. It has some spam mixed in, so scroll past that. 
 
 ## New Year's Eve
 
