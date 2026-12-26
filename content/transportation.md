@@ -21,8 +21,8 @@ This is how most people get around. You'll see rental shops all over the island,
 
 <ul class="price-list">
   <li><span class="price-label">Daily</span> <span class="price-value">250-300 THB</span></li>
-  <li><span class="price-label">Weekly</span> <span class="price-value">Ask the shop</span></li>
-  <li><span class="price-label">Monthly</span> <span class="price-value">3,000-5,000 THB</span></li>
+  <li><span class="price-label">Weekly</span> <span class="price-value">1500</span></li>
+  <li><span class="price-label">Monthly</span> <span class="price-value">4,000-5,000 THB</span></li>
 </ul>
 
 The price depends on the season, the bike's condition, and how long you're renting. Always check the brakes, tires, and lights before you ride off. Take photos of any existing scratches so you don't get blamed for them later.
