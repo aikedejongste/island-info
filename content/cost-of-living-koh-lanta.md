@@ -20,7 +20,7 @@ The cost of living on Koh Lanta depends mostly on your rent and the season. A si
 | KoHub coliving (room, coworking and two meals a day), per month | 49,500-89,500 THB |
 | Coworking day pass | 350-400 THB |
 | Coworking, one month at KoHub | 6,900 THB |
-| Scooter rental, per month | 3,000-5,000 THB |
+| Scooter rental, per month | 4,000-5,000 THB |
 | Taxi ride on the island | 200-500 THB |
 | Meal at a local Thai restaurant | 40-120 THB |
 | Beer from 7-Eleven | 50-65 THB |
@@ -44,7 +44,7 @@ These are our estimates, added up from the prices above.
 
 - Air-conditioned bungalow: 10,000-15,000 THB
 - Mostly local food, around 300 THB a day: about 9,000 THB
-- Scooter: 3,000-5,000 THB
+- Scooter: 4,000-5,000 THB
 - SIM card: about 1,200 THB
 - Working from cafes, plus a few beers, massages and laundry: a few thousand THB
 
@@ -53,7 +53,7 @@ These are our estimates, added up from the prices above.
 - A nicer bungalow or studio in December to February: 20,000 THB or more
 - Eating out more, around 500 THB a day: about 15,000 THB
 - Coworking membership: 6,900 THB
-- Scooter and SIM card: about 5,000 THB
+- Scooter and SIM card: about 5,000-6,000 THB
 - Going out, massages, trips: 8,000 THB or more
 
 If you'd rather not arrange anything yourself, KoHub's coliving package covers your room, coworking and two meals a day for 49,500-89,500 THB a month, depending on the month.

@@ -21,7 +21,7 @@ This is how most people get around. You'll see rental shops all over the island,
 
 <ul class="price-list">
   <li><span class="price-label">Daily</span> <span class="price-value">250-300 THB</span></li>
-  <li><span class="price-label">Weekly</span> <span class="price-value">1500</span></li>
+  <li><span class="price-label">Weekly</span> <span class="price-value">1,500 THB</span></li>
   <li><span class="price-label">Monthly</span> <span class="price-value">4,000-5,000 THB</span></li>
 </ul>
 
