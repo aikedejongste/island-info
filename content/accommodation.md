@@ -11,6 +11,10 @@ Most nomads on Koh Lanta stay in a bungalow or small resort around [Long Beach (
 
 Some places are cheaper when you message them directly on WhatsApp or Facebook. Monthly rates are almost always negotiable in person.
 
+## Cheeky Monkey / Anna House
+
+Nice bungalows with kitchen. Across the road from Kohub. Cheapest way to book is to message them on [WhatsApp](https://wa.me/66862757578?text=Hi,%20my%20name%20is%20..%20and%20I%20found%20you%20on%20LantaNomads.com.%20Do%20you%20have%20availability%20between%20..%20and%20..?). You can see the different bungalows on [their website](https://www.anna-house-lanta.com/?ref=lantanomads). You won't find many reviews online, so ask in the nomad community for recent experiences.
+
 ## KoHub Bungalows
 
 The obvious pick if you want the full coliving/coworking setup. Private bungalows (28 sqm) right next to the KoHub coworking space, about a 5-minute walk from the beach. Each bungalow has AC, king bed, hot shower, mini-fridge, desk, office chair and 1 Gbps WiFi with its own access point.
@@ -69,10 +73,6 @@ Actual apartments (not hotel rooms), which is nice for longer stays. Rated 8.8 o
 Budget pick with great staff. 14 rooms, all with AC. About a 5-10 minute walk from Long Beach. Has a small restaurant and cafe on-site. Rooms from around 400-900 THB/night. The owner goes out of his way to help with tours, transport and anything else you need. Good value if you don't need a pool or beachfront.
 
 [Booking.com](https://www.booking.com/hotel/th/grand-house.html) | [Map](https://www.google.com/maps/search/?api=1&query=Grand+House+Koh+Lanta)
-
-## Cheeky Monkey / Anna House
-
-Nice bungalows with kitchen. Across the road from Kohub. Cheapest way to book is to message them on [WhatsApp](https://wa.me/660862757578?text=Hi,%20my%20name%20is%20..%20and%20I%20found%20you%20on%20LantaNomads.com.%20Do%20you%20have%20availability%20between%20..%20and%20..?). Not much of an online presence, so you won't find many reviews. Ask in the nomad community for recent experiences.
 
 <!--
 ## Maisuree Lanta Resort
