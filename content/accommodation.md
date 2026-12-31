@@ -13,7 +13,9 @@ Some places are cheaper when you message them directly on WhatsApp or Facebook. 
 
 ## Cheeky Monkey / Anna House
 
-Nice bungalows with kitchen. Across the road from Kohub. Cheapest way to book is to message them on [WhatsApp](https://wa.me/66862757578?text=Hi,%20my%20name%20is%20..%20and%20I%20found%20you%20on%20LantaNomads.com.%20Do%20you%20have%20availability%20between%20..%20and%20..?). You can see the different bungalows on [their website](https://www.anna-house-lanta.com/?ref=lantanomads). You won't find many reviews online, so ask in the nomad community for recent experiences.
+Nice bungalows with kitchen. Across the road from Kohub. Cheapest way to book is to message them on [WhatsApp](https://wa.me/66862757578?text=Hi,%20my%20name%20is%20..%20and%20I%20found%20you%20on%20LantaNomads.com.%20Do%20you%20have%20availability%20between%20..%20and%20..?). You can see the different bungalows on [their website](https://www.anna-house-lanta.com/?ref=lantanomads).
+
+[Map](https://maps.app.goo.gl/N8aCzdX4q6hkJTkRA)
 
 ## KoHub Bungalows
 
